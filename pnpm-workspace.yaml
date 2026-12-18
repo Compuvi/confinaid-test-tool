@@ -20,12 +20,15 @@ overrides:
   # 2.13.0 ages past the cutoff (~36h), then this line can be removed.
   "@reduxjs/toolkit": "2.12.0"
   brace-expansion: ">=5.0.9"
+  # Dependabot security alert (2026-12): cross-spawn below 7.1.2.
+  "cross-spawn@^7": ">=7.1.2 <8"
   fast-uri: ">=4.1.2"
   # GHSA advisories of 2026-10-08 (JS injection; dev-only, via semantic-release).
   handlebars: ">=4.7.10"
   js-yaml: ">=4.3.1"
-  # GHSA-g3hv-75wg-m249 (globparts DoS, 2026-10-30): only 11.0.1+ is patched.
-  minimatch: ">=11.0.1"
+  # GHSA-g3hv-75wg-m249 (globparts DoS, 2026-10-30) and its 2026-12 follow-up:
+  # only 11.0.10+ is patched.
+  minimatch: ">=11.0.10"
   nanoid: ">=3.3.17"
   picomatch: ">=4.0.4"
   # Event-loop DoS via indexed source-map offsets (via Vite/PostCSS, Tailwind).
